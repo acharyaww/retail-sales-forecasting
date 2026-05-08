@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Data — kept private
+data/
+*.csv
+*.json
+
+# Generated artifacts
+figures/
+*.html
+*.pdf
+
+# OS / editor
+.DS_Store
+.Rhistory
+.idea/
+.vscode/
